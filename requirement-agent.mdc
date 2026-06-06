@@ -1,0 +1,19 @@
+---
+description: Requirement Gathering Agentic System assessment rules
+globs:
+  - "**/*.py"
+alwaysApply: true
+---
+
+# Requirement Gathering Agent Rules
+
+- Keep the workflow split into exactly three agent responsibilities:
+  - Research Agent: collects and normalizes company profile evidence.
+  - Requirement Agent: turns research plus customer ask into a structured requirements document.
+  - Summary Agent: creates stakeholder-specific summaries.
+- Route external company research through `tools/mcp_web_tool.py` so the MCP-style tool boundary is easy to demonstrate.
+- Do not make Sales and Technical summaries identical. Sales must focus on business fit, company nature, domain, size, and explicit ask. Technical must focus on business context, requirements, implementation expectations, integrations, and validation.
+- Use the local Ollama connector in `tools/ollama_client.py` for LLM-based generation when the UI toggle enables it.
+- Keep report generation deterministic enough for localhost demos and interviews.
+- Handle failed website research gracefully and continue producing a document with a visible research status.
+- Save generated outputs to `reports/` by default, or to a user-provided Google Drive synced folder path.

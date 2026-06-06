@@ -1,0 +1,159 @@
+REQUIREMENT GATHERING DOCUMENT
+
+Generated On: 2026-06-04 21:05
+Company Name: Xero
+Website: https://www.xero.com/
+Research Status: success
+
+1. Business Profile
+Nature of Company:
+Xero software for small businesses connects you to your bank, accountant, bookkeeper, and other business apps. Start a free trial today.
+
+Business Domain:
+Accounting / Finance
+
+Estimated Company Size:
+Large or enterprise-scale
+
+Website Evidence Used:
+- Xero software for small businesses connects you to your bank, accountant, bookkeeper, and other business apps. Start a free trial today.
+- Get back to what you love with Xero
+- Join over 4.9 million customers using Xero
+- Get more done with JAX, your new AI financial superagent
+- Try accounting software for everyday business
+- Plans to suit your business
+- Starter
+- Standard
+
+2. Explicit Customer Ask
+Need a crm dashboard for managing customers
+
+3. Functional Requirements
+- Role-based dashboard views
+- KPI cards and trend charts
+- Filterable operational reports
+- Customer profile management
+- Deal or interaction tracking
+- Customer search and segmentation
+- User authentication and role-based permissions
+- Admin configuration for users, roles, and master data
+- Activity history for key business records
+
+4. Data And Integration Requirements
+- Capture core company, customer, user, and transaction entities relevant to the request
+- Provide import/export support for onboarding and reporting
+- Expose integration-ready API boundaries for future systems
+- Maintain validation rules, audit logs, and backup-ready data storage
+
+5. Technical Requirements
+- Web application deployable on localhost for demo and cloud-ready for production
+- Streamlit prototype layer for interview demonstration
+- Modular three-agent design: Research Agent, Requirement Agent, Summary Agent
+- MCP-style research tool used by Research Agent for connected website analysis
+- Secure session handling, input validation, and environment-based configuration
+- Responsive UI for business and technical stakeholders
+
+6. Non-Functional Requirements
+- Reliability: graceful handling when a website cannot be scraped
+- Security: no hard-coded secrets; user and document access controlled externally
+- Usability: summaries must be concise and role-specific
+- Maintainability: agents and tools remain separated by responsibility
+
+7. Success Criteria
+- Company profile is researched from the provided website URL
+- Requirement document is generated and saved locally or to a configured Google Drive folder
+- Salesperson summary includes nature of company, domain, size, and explicit ask
+- Technical summary includes business context, requirements, and implementation expectations
+- Candidate can demonstrate Cursor rules, prompts, MCP tool flow, and validation steps
+
+LLM Status: Ollama generation failed, deterministic fallback used.
+Error: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+
+Here is a concise Salesperson summary:
+
+**Summary**
+
+Xero is a leading accounting software company that serves large-scale enterprises in the finance and accounting industry. As a small business owner, you're looking to integrate a CRM (Customer Relationship Management) solution into your existing workflow.
+
+**Key Highlights:**
+
+* Xero's cloud-based accounting software connects with various business apps, including CRM tools.
+* Our platform offers a seamless integration with popular CRMs like Salesforce or HubSpot.
+* With Xero, you can manage customer interactions, sales pipeline, and marketing efforts in one place.
+
+**Sales Qualification Angle:**
+To qualify this opportunity, I'd ask:
+
+* Are you currently using an accounting software that integrates with your CRM?
+* Do you have a existing CRM system in place, or are you looking to implement one?
+* How do you currently manage customer relationships and sales pipeline?
+
+By understanding these pain points, we can determine if Xero's CRM integration capabilities align with your business needs.
+
+**Technical Person Summary**
+
+**Company:** Xero
+**Project:** CRM Dashboard Development for Small Business Clients
+
+**Nature of the Business:**
+Xero is a cloud-based accounting and bookkeeping software designed for small businesses. The platform connects users to their bank accounts, accountants, and other business apps, providing a comprehensive view of financial management.
+
+**Specific Client Requirements:**
+
+* Develop a CRM (Customer Relationship Management) dashboard that integrates with Xero's existing infrastructure.
+* The dashboard should provide real-time customer data, including contact information, transaction history, and sales performance metrics.
+* The solution must be scalable to accommodate growing client bases and adapt to changing business needs.
+
+**Technical Breakdown:**
+
+* **Functional Requirements:**
+	+ Data integration with Xero's API
+	+ Customizable dashboard layout and design
+	+ Real-time data updates and synchronization
+	+ User authentication and authorization
+	+ Mobile responsiveness and accessibility
+* **Non-Functional Requirements:**
+	+ High availability and uptime (99.9% minimum)
+	+ Scalability to handle increased traffic and user growth
+	+ Security and data encryption measures
+
+**Integrations/Data/Security Considerations:**
+
+* Integrate with Xero's API to access customer data and transaction history.
+* Utilize secure authentication methods, such as OAuth or SAML, to ensure user authorization and data protection.
+* Implement data encryption measures, including SSL/TLS certificates and secure data storage solutions.
+* Ensure compliance with relevant data protection regulations, such as GDPR and CCPA.
+
+**Testing Considerations:**
+
+* Conduct unit testing, integration testing, and UI testing to validate the CRM dashboard's functionality and performance.
+* Perform load testing and stress testing to ensure the solution can handle increased traffic and user growth.
+* Validate data accuracy and consistency through data validation and quality assurance checks.
+
+**Deployment Considerations:**
+
+* Deploy the CRM dashboard on a cloud-based infrastructure (e.g., AWS, Azure, Google Cloud) for scalability and reliability.
+* Utilize containerization (e.g., Docker) to ensure efficient deployment and management of the solution.
+* Implement continuous integration and delivery (CI/CD) pipelines to automate testing, building, and deployment processes.
+
+**Technical Skills Required:**
+
+* Proficiency in programming languages such as JavaScript, Python, or Ruby
+* Experience with CRM software development and Xero's API
+* Knowledge of cloud-based infrastructure and containerization technologies
+* Familiarity with data encryption measures and security protocols
+
+**Timeline and Milestones:**
+
+* Project kickoff: [Insert Date]
+* Functional requirements completion: [Insert Date]
+* Non-functional requirements testing and validation: [Insert Date]
+* Deployment and go-live: [Insert Date]
+
+**Deliverables:**
+
+* A fully functional CRM dashboard with real-time customer data and transaction history
+* Comprehensive documentation of the solution, including API integrations and technical details
+* User acceptance testing (UAT) report and feedback
+
+Note: This summary is a general outline and may need to be adapted based on specific project requirements and client needs.
